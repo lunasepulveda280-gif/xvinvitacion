@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis XV - Elinor Isbelia</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #eadcff, #f4ecff, #e7d8ff);
+      color: #5d4b7a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Contenedor principal estilo tarjeta */
+    .card {
+      width: 100%;
+      max-width: 1000px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-radius: 28px;
+      overflow: hidden;
+      display: flex; /* Esto pone la imagen y el texto a los lados */
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+      border: 1px solid rgba(255,255,255,0.8);
+    }
+
+    /* Lado Izquierdo: La Imagen */
+    .image-side {
+      flex: 1;
+      /*foto.jpg*/
+      background: url('foto.jpeg') no-repeat center center;
+      background-size: cover;
+      min-height: 600px;
+    }
+
+    /* Lado Derecho: El Contenido */
+    .content-side {
+      flex: 1.2;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .subtitle {
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 0.8rem;
+      color: #a78bd8;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #9b7fd1;
+      margin-bottom: 5px;
+    }
+
+    .name {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #7d63b0;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #e7d8ff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .text {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #6f5d8e;
+      margin-bottom: 25px;
+      font-style: italic;
+    }
+
+    /* Información de Fecha, Hora, Lugar */
+    .info {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background: #fdfaff;
+      border-radius: 15px;
+      padding: 12px;
+      text-align: left;
+      border-left: 4px solid #9b7fd1;
+      box-shadow: 0 4px 10px rgba(0,0,0,.03);
+    }
+
+    .box .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: #9c85c8;
+      font-weight: bold;
+    }
+
+    .box .value {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #5d4b7a;
+    }
+
+    /* Cuenta regresiva */
+    .countdown-section {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .time-box {
+      background: white;
+      border-radius: 12px;
+      padding: 10px;
+      flex: 1;
+      border: 1px solid #e8dcff;
+    }
+
+    .number {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #9b7fd1;
+    }
+
+    .label2 {
+      font-size: 0.65rem;
+      color: #7f6c99;
+      text-transform: uppercase;
+    }
+
+    /* Botones */
+    .btns {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    a.button {
+      text-align: center;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .google { background: #9b7fd1; color: white; }
+    .whatsapp { background: #25d366; color: white; }
+    a.button:hover { opacity: 0.8; transform: scale(1.02); }
+
+    /* Adaptación para Celulares */
+    @media (max-width: 850px) {
+      .card { flex-direction: column; }
+      .image-side { min-height: 400px; }
+      .content-side { padding: 30px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="image-side"></div>
+
+    <div class="content-side">
+      <section class="hero">
+        <div class="subtitle">Te invito a celebrar</div>
+        <h1>los XV Años de</h1>
+        <div class="name">Elinor Isbelia Sepulveda</div>
+        <p class="text">
+          "Con mucha alegría quiero compartir contigo uno de los momentos más importantes de mi vida.
+        Tu presencia hará este día aún más especial."
+        </p>
+      </section>
+
+      <section class="info">
+        <div class="box">
+          <span class="label">📅 Fecha:</span>
+          <span class="value">15 de Abril de 2026</span>
+        </div>
+        <div class="box">
+          <span class="label">⏰ Hora:</span>
+          <span class="value">7:30 PM</span>
+        </div>
+        <div class="box">
+          <span class="label">📍 Dirección:</span>
+          <span class="value">Manz 54 casa 17 Villa Dariana</span>
+        </div>
+      </section>
+
+      <section class="countdown-section">
+        <div class="countdown">
+          <div class="time-box"><span class="number" id="days">00</span><br><span class="label2">Días</span></div>
+          <div class="time-box"><span class="number" id="hours">00</span><br><span class="label2">Horas</span></div>
+          <div class="time-box"><span class="number" id="minutes">00</span><br><span class="label2">Mins</span></div>
+          <div class="time-box"><span class="number" id="seconds">00</span><br><span class="label2">Segs</span></div>
+        </div>
+      </section>
+
+      <div class="btns">
+        <a class="button google" href="https://forms.gle/vF5nVvJnSq2Q9KAK7" target="_blank">Confirmar en Google Forms</a>
+        <a class="button whatsapp" href="https://wa.me/573218789825?text=Hola,%20confirmo%20mi%20asistencia." target="_blank">Confirmar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fechaObjetivo = new Date("Apr 15, 2026 19:30:00").getTime();
+    function actualizarCuenta() {
+      const ahora = new Date().getTime();
+      const dist = fechaObjetivo - ahora;
+      if (dist > 0) {
+        document.getElementById("days").innerText = Math.floor(dist / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").innerText = Math.floor((dist % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        document.getElementById("minutes").innerText = Math.floor((dist % (1000 * 60 * 60)) / (1000 * 60));
+        document.getElementById("seconds").innerText = Math.floor((dist % (1000 * 60)) / 1000);
+      }
+    }
+    setInterval(actualizarCuenta, 1000);
+    actualizarCuenta();
+  </script>
+
+</body>
+</html>
